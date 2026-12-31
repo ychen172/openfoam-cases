@@ -20,3 +20,7 @@ CMakeUserPresets.json
 
 # Claude
 CLAUDE.md
+
+/Literatures
+
+.DS_Store
